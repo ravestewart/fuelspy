@@ -1,7 +1,7 @@
 // POST /api/detours — detour cost for up to 25 candidate stations in one ORS matrix call (spec §4).
 // Body: { legs:[{a:{lat,lng}, s:{lat,lng}, b:{lat,lng}}], avoidTolls?: boolean }
 // For each leg: via = a->s + s->b, direct = a->b, extra = via - direct (clamped at 0). Null if unroutable.
-const ORS_URL = 'https://api.openrouteservice.org/v2/matrix/driving-car';
+const ORS_URL = 'https://api.heigit.org/openrouteservice/v2/matrix/driving-car';
 const MAX_LEGS = 25;
 const MAX_ORS_CALLS = 12;
 

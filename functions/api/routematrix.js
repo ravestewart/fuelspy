@@ -33,7 +33,7 @@ export async function onRequestPost(context) {
 
   try {
     const orsRes = await fetch(
-      'https://api.openrouteservice.org/v2/matrix/driving-car',
+      'https://api.heigit.org/openrouteservice/v2/matrix/driving-car',
       {
         method: 'POST',
         headers: {

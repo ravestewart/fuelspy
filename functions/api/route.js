@@ -2,7 +2,7 @@
 // Body: { origin:{lat,lng}, destination:{lat,lng}, avoidTolls?: boolean }
 // Returns { distance_m, duration_s, geometry:[[lng,lat],...], steps:[{name,distance_m,duration_s,way_points}],
 //           tollways:[[from,to,0|1],...], attribution }
-const ORS_URL = 'https://api.openrouteservice.org/v2/directions/driving-car/geojson';
+const ORS_URL = 'https://api.heigit.org/openrouteservice/v2/directions/driving-car/geojson';
 const ATTRIBUTION = '© openrouteservice by HeiGIT | Data from OpenStreetMap';
 const MAX_STRAIGHT_KM = 5000;
 
